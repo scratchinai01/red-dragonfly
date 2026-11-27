@@ -68,11 +68,21 @@ export interface AromaBooster {
   id: string;
   name: string;
   category: '溫辛提暖' | '自然鮮味' | '清新解膩' | '堅果焙香';
-  aromaGain: number; // +10 ~ +28 flavor richness score
-  sodiumMg: number;
-  colorHex: string;
-  benefit: string;
-  pairingHint: string;
+  aromaBoost: number; // 增香 %
+  saltReduction: number | null; // 可減少鹽分 %（沒有就填 null）
+  description: string;
+  color: string;
+  emoji: string;
+  selected: boolean; // true = 一開啟就預先勾選
+  model3D: string; // 預留的 3D 模型路徑（目前餐盤用程式繪製）
+  sodiumMg: number; // 每份鈉含量，用來計算餐盤總鈉
+}
+
+export interface AromaSection {
+  category: string;
+  title: string;
+  description: string;
+  ingredients: AromaBooster[];
 }
 
 export interface StoreProduct {

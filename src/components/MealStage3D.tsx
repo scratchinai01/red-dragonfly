@@ -1174,7 +1174,7 @@ function buildAromaGarnishGroup(aromaIds: string[]): THREE.Group {
       g.add(strip);
     }
   }
-  if (aromaIds.includes('scallion')) {
+  if (aromaIds.includes('green_onion')) {
     const mat = new THREE.MeshStandardMaterial({ color: '#3F8E3B', roughness: 0.55 });
     for (let i = 0; i < 10; i++) {
       const ring = new THREE.Mesh(new THREE.TorusGeometry(0.088, 0.028, 6, 12), mat);
@@ -1201,7 +1201,7 @@ function buildAromaGarnishGroup(aromaIds: string[]): THREE.Group {
     wedge.position.set(0.08, 0.32, 2.02);
     g.add(wedge);
   }
-  if (aromaIds.includes('sesame')) {
+  if (aromaIds.includes('white_sesame')) {
     const mat = new THREE.MeshStandardMaterial({ color: '#EFE2C3', roughness: 0.65 });
     const geo = new THREE.SphereGeometry(0.046, 8, 6);
     geo.scale(1.4, 0.6, 0.9);
@@ -1226,7 +1226,7 @@ function buildAromaGarnishGroup(aromaIds: string[]): THREE.Group {
       g.add(cap);
     }
   }
-  if (aromaIds.includes('kelp')) {
+  if (aromaIds.includes('kombu_bonito_stock')) {
     const kelpMat = new THREE.MeshStandardMaterial({ color: '#3F6356', roughness: 0.55 });
     const leaf = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.042, 0.34), kelpMat);
     leaf.position.set(1.98, 0.27, 0.12);

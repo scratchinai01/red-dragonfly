@@ -1,5 +1,6 @@
 import type {
   AromaBooster,
+  AromaSection,
   CommunityGroup,
   DemoNeighborhood,
   DietaryProfile,
@@ -102,7 +103,8 @@ export const DEFAULT_DIETARY_PROFILE: DietaryProfile = {
 export const SOLAR_TERMS = foodsData.solarTerms as SolarTermItem[];
 
 // 天然辛香提味食材：資料在 foods.json 的 aromaBoosters
-export const AROMA_BOOSTERS = foodsData.aromaBoosters as AromaBooster[];
+export const AROMA_SECTION = foodsData.aromaBoosters as AromaSection;
+export const AROMA_BOOSTERS: AromaBooster[] = AROMA_SECTION.ingredients;
 
 export const CHAIN_METADATA: Record<
   StoreChain,

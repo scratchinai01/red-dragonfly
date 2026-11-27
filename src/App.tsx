@@ -28,6 +28,7 @@ import { RadarMapView } from './components/RadarMapView';
 import { TreasureHuntStage } from './components/TreasureHuntStage';
 import {
   AROMA_BOOSTERS,
+  AROMA_SECTION,
   CHAIN_METADATA,
   DEFAULT_DIETARY_PROFILE,
   DEMO_NEIGHBORHOODS,
@@ -112,11 +113,10 @@ export default function App() {
   const [selectedSolarId, setSelectedSolarId] = useState<string>(() => detectCurrentSolarTermId());
 
   // Module 2: Taste Bud Rehab natural aroma boosters (no manual salt slider!)
-  const [selectedAromaIds, setSelectedAromaIds] = useState<string[]>([
-    'ginger',
-    'mushroom',
-    'scallion',
-  ]);
+  const [selectedAromaIds, setSelectedAromaIds] = useState<string[]>(() => {
+    const preset = AROMA_BOOSTERS.filter((a) => a.selected).map((a) => a.id);
+    return preset.length > 0 ? preset : ['ginger', 'mushroom', 'green_onion'];
+  });
 
   // Module 3: Nearby Flavor Radar (Geolocation + Overpass API + Leaflet)
   const [userCoords, setUserCoords] = useState<{ lat: number; lng: number }>({
@@ -386,7 +386,7 @@ export default function App() {
   );
 
   const tasteRehabMetrics = useMemo(() => {
-    const aromaGainSum = activeAromas.reduce((acc, a) => acc + a.aromaGain, 0);
+    const aromaGainSum = activeAromas.reduce((acc, a) => acc + a.aromaBoost, 0);
     const aromaSatisfaction = Math.min(100, 42 + aromaGainSum);
     const naturalSodiumMg = Math.min(
       profile.sodiumLimitMg - 40,
@@ -1158,10 +1158,10 @@ export default function App() {
 
               <section className="rounded-2xl border border-[#D8CFC4] bg-[#FFFFFF] p-4 sm:p-5">
                 <h2 className="font-serif text-lg font-bold text-[#1F1D1A]">
-                  點選天然辛香提味（加到 3D 餐盤）
+                  {AROMA_SECTION.title}
                 </h2>
                 <p className="mt-1 text-sm text-[#575049]">
-                  透過天然香氣喚醒味蕾，少鹽也能吃出鮮甜與層次：
+                  {AROMA_SECTION.description}：
                 </p>
 
                 <div className="mt-3 space-y-2">
@@ -1181,12 +1181,13 @@ export default function App() {
                       >
                         <div>
                           <p className="text-base font-bold text-[#1F1D1A]">
+                            {aroma.emoji && <span className="mr-1">{aroma.emoji}</span>}
                             {aroma.name}
                             <span className="ml-2 text-xs font-medium text-[#575049]">
-                              {aroma.category} · 增香 +{aroma.aromaGain}%
+                              {aroma.category} · 增香 +{aroma.aromaBoost}%
                             </span>
                           </p>
-                          <p className="mt-0.5 text-xs text-[#575049]">{aroma.benefit}</p>
+                          <p className="mt-0.5 text-xs text-[#575049]">{aroma.description}</p>
                         </div>
                         <span
                           className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-sm font-bold ${

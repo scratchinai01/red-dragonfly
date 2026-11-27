@@ -1,66 +1,89 @@
 {
-  "aromaBoosters": [
-    {
-      "id": "ginger",
-      "name": "嫩薑絲",
-      "category": "溫辛提暖",
-      "aromaGain": 24,
-      "sodiumMg": 2,
-      "colorHex": "#E9C46A",
-      "benefit": "刺激口腔溫熱感與嗅覺層次，可自然減少約 25% 鹽分需求",
-      "pairingHint": "超商鮮菇湯、雞湯或溫豆漿周邊鮮食最佳拍檔"
-    },
-    {
-      "id": "mushroom",
-      "name": "鮮香菇・鴻喜菇",
-      "category": "自然鮮味",
-      "aromaGain": 28,
-      "sodiumMg": 5,
-      "colorHex": "#8D6E63",
-      "benefit": "富含鳥苷酸（天然鮮味），讓清淡湯品喝起來像慢火熬煮般鮮甜",
-      "pairingHint": "選擇超商「鮮菇湯」或「菇菇溫沙拉」即可直接攝取"
-    },
-    {
-      "id": "scallion",
-      "name": "翠綠蔥花",
-      "category": "溫辛提暖",
-      "aromaGain": 18,
-      "sodiumMg": 3,
-      "colorHex": "#4E9A47",
-      "benefit": "揮發性硫化物帶來熟悉家常香氣，快速喚醒長輩進食食慾",
-      "pairingHint": "搭配嫩豆腐、雞胸肉或熱湯入口更添層次"
-    },
-    {
-      "id": "lemon",
-      "name": "現擠檸檬清香",
-      "category": "清新解膩",
-      "aromaGain": 22,
-      "sodiumMg": 1,
-      "colorHex": "#EAB308",
-      "benefit": "微酸刺激唾液分泌並放大味蕾對鹹味的敏感度，少鹽一樣夠味",
-      "pairingHint": "非常適合搭配迷迭香雞胸或清燙花椰菜"
-    },
-    {
-      "id": "sesame",
-      "name": "烘焙白芝麻",
-      "category": "堅果焙香",
-      "aromaGain": 20,
-      "sodiumMg": 2,
-      "colorHex": "#D4A373",
-      "benefit": "濃郁焙炒脂香停留在鼻腔，讓清蒸蔬菜與豆腐吃起來更滿足",
-      "pairingHint": "選擇「胡麻醬減半」或撒上白芝麻的溫時蔬杯"
-    },
-    {
-      "id": "kelp",
-      "name": "天然昆布柴魚高湯",
-      "category": "自然鮮味",
-      "aromaGain": 26,
-      "sodiumMg": 18,
-      "colorHex": "#52796F",
-      "benefit": "麩胺酸與肌苷酸雙重協同，創造溫潤回甘的低鈉底味",
-      "pairingHint": "挑選關東煮原味蘿蔔湯或柴魚冷豆腐最容易取得"
-    }
-  ],
+  "aromaBoosters": {
+    "category": "天然辛香提味",
+    "title": "點選天然辛香提味（加到 3D 餐盤）",
+    "description": "透過天然香氣喚醒味蕾，少鹽也能吃出鮮甜與層次",
+    "ingredients": [
+      {
+        "id": "ginger",
+        "name": "嫩薑絲",
+        "category": "溫辛提暖",
+        "aromaBoost": 24,
+        "saltReduction": 25,
+        "description": "刺激口腔溫熱感與嗅覺層次，可自然減少約25%鹽分需求",
+        "color": "#E8D39B",
+        "emoji": "🫚",
+        "selected": false,
+        "model3D": "models/ginger.glb",
+        "sodiumMg": 2
+      },
+      {
+        "id": "mushroom",
+        "name": "鮮香菇・鴻喜菇",
+        "category": "自然鮮味",
+        "aromaBoost": 28,
+        "saltReduction": null,
+        "description": "富含鳥苷酸（天然鮮味），讓清淡湯品喝起來像慢火熬煮般鮮甜",
+        "color": "#A67B5B",
+        "emoji": "🍄",
+        "selected": false,
+        "model3D": "models/mushroom.glb",
+        "sodiumMg": 5
+      },
+      {
+        "id": "green_onion",
+        "name": "翠綠蔥花",
+        "category": "溫辛提暖",
+        "aromaBoost": 18,
+        "saltReduction": null,
+        "description": "揮發性硫化物帶來熟悉家常香氣，快速喚醒長輩進食食慾",
+        "color": "#65A844",
+        "emoji": "🌿",
+        "selected": false,
+        "model3D": "models/green_onion.glb",
+        "sodiumMg": 3
+      },
+      {
+        "id": "lemon",
+        "name": "現擠檸檬清香",
+        "category": "清新解膩",
+        "aromaBoost": 22,
+        "saltReduction": null,
+        "description": "微酸刺激唾液分泌並放大味蕾對鹹味的敏感度，少鹽一樣夠味",
+        "color": "#F5D547",
+        "emoji": "🍋",
+        "selected": false,
+        "model3D": "models/lemon.glb",
+        "sodiumMg": 1
+      },
+      {
+        "id": "white_sesame",
+        "name": "烘焙白芝麻",
+        "category": "堅果焙香",
+        "aromaBoost": 20,
+        "saltReduction": null,
+        "description": "濃郁焙炒脂香停留在鼻腔，讓清蒸蔬菜與豆腐吃起來更滿足",
+        "color": "#EFE2C6",
+        "emoji": "🌾",
+        "selected": false,
+        "model3D": "models/white_sesame.glb",
+        "sodiumMg": 2
+      },
+      {
+        "id": "kombu_bonito_stock",
+        "name": "天然昆布柴魚高湯",
+        "category": "自然鮮味",
+        "aromaBoost": 26,
+        "saltReduction": null,
+        "description": "麩胺酸與肌苷酸雙重協同，創造溫潤回甘的低鈉底味",
+        "color": "#C89B53",
+        "emoji": "🍲",
+        "selected": false,
+        "model3D": "models/kombu_bonito_stock.glb",
+        "sodiumMg": 18
+      }
+    ]
+  },
   "solarTerms": [
     {
       "id": "lidong",
@@ -93,7 +116,7 @@
       "defaultAromaIds": [
         "ginger",
         "mushroom",
-        "scallion"
+        "green_onion"
       ],
       "nutritionEstimate": {
         "kcal": 410,
@@ -131,9 +154,9 @@
         }
       ],
       "defaultAromaIds": [
-        "sesame",
-        "kelp",
-        "scallion"
+        "white_sesame",
+        "kombu_bonito_stock",
+        "green_onion"
       ],
       "nutritionEstimate": {
         "kcal": 385,
@@ -171,8 +194,8 @@
         }
       ],
       "defaultAromaIds": [
-        "scallion",
-        "kelp",
+        "green_onion",
+        "kombu_bonito_stock",
         "lemon"
       ],
       "nutritionEstimate": {
@@ -212,7 +235,7 @@
       ],
       "defaultAromaIds": [
         "lemon",
-        "sesame",
+        "white_sesame",
         "ginger"
       ],
       "nutritionEstimate": {
