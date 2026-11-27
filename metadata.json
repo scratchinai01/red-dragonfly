@@ -1,0 +1,10 @@
+{
+  "name": "紅蜻蜓｜樂齡近距尋味與家人報平安",
+  "description": "為高齡長輩設計的通用設計原型：以慢步時間找附近超商、白話鹹度標示的低鈉組合、超商尋寶卡、一鍵 LINE 報平安給家人，以及鄰居共食邀請。無障礙資訊只呈現圖資明確標示，不臆測。",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

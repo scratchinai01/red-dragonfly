@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF7F2;
+  --surface: #FFFFFF;
+  --surface-muted: #F2ECE3;
+  --border: #D8CFC4;
+  --ink: #1F1D1A;
+  --muted: #575049;
+  --primary: #C83E2B;
+  --primary-hover: #9E2D1E;
+  --sage: #2E6F40;
+  --amber: #B45309;
+  --font-sans: "Noto Sans TC", "Plus Jakarta Sans", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-serif: "Noto Serif TC", Georgia, serif;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+html.rd-large-text {
+  font-size: 18.5px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Leaflet map high-contrast senior polish */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #EFE9DF;
+}
+
+.rd-user-marker,
+.rd-store-marker {
+  background: transparent;
+  border: none;
+}
+
+.leaflet-control-zoom a {
+  width: 44px !important;
+  height: 44px !important;
+  line-height: 44px !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: #1F1D1A !important;
+  border-color: #D8CFC4 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
